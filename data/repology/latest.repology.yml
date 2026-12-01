@@ -1,29 +1,169 @@
-- repo: parrot
-  subrepo: parrot-updates/main
+- repo: raspbian_testing
+  subrepo: main
   srcname: litecli
   binnames:
     - litecli
   visiblename: litecli
-  version: 1.15.0
-  origversion: 1.15.0-2
-  status: outdated
+  version: 1.17.1
+  origversion: 1.17.1-3
+  status: newest
   maintainers:
     - daniel@debian.org
   categories:
     - misc
-- repo: pureos_landing
-  subrepo: landing/main
+- repo: fedora_41
+  subrepo: release
+  srcname: litecli
+  binnames:
+    - litecli
+    - python3-litecli
+  visiblename: litecli
+  version: 1.9.0
+  origversion: 1.9.0-8.fc41
+  status: outdated
+  summary: CLI for SQLite databases
+  licenses:
+    - BSD
+  categories:
+    - Unspecified
+- repo: fedora_42
+  subrepo: release
+  srcname: litecli
+  binnames:
+    - litecli
+    - python3-litecli
+  visiblename: litecli
+  version: 1.9.0
+  origversion: 1.9.0-10.fc42
+  status: outdated
+  summary: CLI for SQLite databases
+  licenses:
+    - LicenseRef-Callaway-BSD
+  categories:
+    - Unspecified
+- repo: fedora_43
+  subrepo: release
   srcname: litecli
   binnames:
     - litecli
   visiblename: litecli
   version: 1.15.0
-  origversion: 1.15.0-2
+  origversion: 1.15.0-3.fc43
   status: outdated
+  summary: CLI for SQLite Databases with auto-completion and syntax highlighting
+  licenses:
+    - BSD-3-Clause
+  categories:
+    - Unspecified
+- repo: fedora_44
+  subrepo: release
+  srcname: litecli
+  binnames:
+    - litecli
+  visiblename: litecli
+  version: 1.15.0
+  origversion: 1.15.0-4.fc44
+  status: outdated
+  summary: CLI for SQLite Databases with auto-completion and syntax highlighting
+  licenses:
+    - BSD-3-Clause
+  categories:
+    - Unspecified
+- repo: fedora_45
+  subrepo: release
+  srcname: litecli
+  binnames:
+    - litecli
+  visiblename: litecli
+  version: 1.17.1
+  origversion: 1.17.1-3.fc45
+  status: newest
+  summary: CLI for SQLite Databases with auto-completion and syntax highlighting
+  licenses:
+    - BSD-3-Clause
+  categories:
+    - Unspecified
+- repo: fedora_rawhide
+  subrepo: development
+  srcname: litecli
+  binnames:
+    - litecli
+  visiblename: litecli
+  version: 1.17.1
+  origversion: 1.17.1-3.fc45
+  status: newest
+  summary: CLI for SQLite Databases with auto-completion and syntax highlighting
+  licenses:
+    - BSD-3-Clause
+  categories:
+    - Unspecified
+- repo: gentoo
+  srcname: dev-db/litecli
+  visiblename: dev-db/litecli
+  version: "9999"
+  origversion: null
+  status: rolling
+  summary: CLI for SQLite with auto-completion and syntax highlighting
+  maintainers:
+    - mario.haustein@hrz.tu-chemnitz.de
+    - proxy-maint@gentoo.org
+  licenses:
+    - BSD
+  categories:
+    - dev-db
+- repo: gentoo
+  srcname: dev-db/litecli
+  visiblename: dev-db/litecli
+  version: 1.17.1
+  origversion: null
+  status: newest
+  summary: CLI for SQLite with auto-completion and syntax highlighting
+  maintainers:
+    - mario.haustein@hrz.tu-chemnitz.de
+    - proxy-maint@gentoo.org
+  licenses:
+    - BSD
+  categories:
+    - dev-db
+- repo: gentoo_ovl_pentoo
+  srcname: dev-db/litecli
+  visiblename: dev-db/litecli
+  version: 1.17.1
+  origversion: null
+  status: newest
+  maintainers:
+    - mario.haustein@hrz.tu-chemnitz.de
+    - proxy-maint@gentoo.org
+  categories:
+    - dev-db
+- repo: gnuguix
+  srcname: litecli
+  binname: litecli
+  visiblename: litecli
+  version: 1.15.0
+  origversion: null
+  status: outdated
+  summary: CLI for SQLite databases
+- repo: homebrew
+  srcname: litecli
+  visiblename: litecli
+  version: 1.17.1
+  origversion: null
+  status: newest
+  summary: CLI for SQLite Databases with auto-completion and syntax highlighting
+- repo: kali_rolling
+  subrepo: main
+  srcname: litecli
+  binnames:
+    - litecli
+  visiblename: litecli
+  version: 1.17.1
+  origversion: 1.17.1-3
+  status: newest
   maintainers:
     - daniel@debian.org
   categories:
-    - database
+    - misc
 - repo: raspbian_oldstable
   subrepo: main
   srcname: litecli
@@ -50,19 +190,143 @@
     - daniel@debian.org
   categories:
     - misc
-- repo: raspbian_testing
-  subrepo: main
+- repo: liguros_stable
+  srcname: dev-db/litecli
+  visiblename: dev-db/litecli
+  version: "9999"
+  origversion: null
+  status: rolling
+  summary: CLI for SQLite with auto-completion and syntax highlighting
+  maintainers:
+    - mario.haustein@hrz.tu-chemnitz.de
+    - proxy-maint@gentoo.org
+  licenses:
+    - BSD
+  categories:
+    - dev-db
+- repo: liguros_stable
+  srcname: dev-db/litecli
+  visiblename: dev-db/litecli
+  version: 1.15.0
+  origversion: null
+  status: outdated
+  summary: CLI for SQLite with auto-completion and syntax highlighting
+  maintainers:
+    - mario.haustein@hrz.tu-chemnitz.de
+    - proxy-maint@gentoo.org
+  licenses:
+    - BSD
+  categories:
+    - dev-db
+- repo: liguros_develop
+  srcname: dev-db/litecli
+  visiblename: dev-db/litecli
+  version: 1.17.1
+  origversion: null
+  status: newest
+  summary: CLI for SQLite with auto-completion and syntax highlighting
+  maintainers:
+    - mario.haustein@hrz.tu-chemnitz.de
+    - proxy-maint@gentoo.org
+  licenses:
+    - BSD
+  categories:
+    - dev-db
+- repo: liguros_develop
+  srcname: dev-db/litecli
+  visiblename: dev-db/litecli
+  version: "9999"
+  origversion: null
+  status: rolling
+  summary: CLI for SQLite with auto-completion and syntax highlighting
+  maintainers:
+    - mario.haustein@hrz.tu-chemnitz.de
+    - proxy-maint@gentoo.org
+  licenses:
+    - BSD
+  categories:
+    - dev-db
+- repo: macports
+  srcname: databases/litecli
+  binname: litecli
+  visiblename: litecli
+  version: 1.15.0
+  origversion: null
+  status: outdated
+  summary: CLI for SQLite Databases with auto-completion and syntax highlighting
+  maintainers:
+    - nomaintainer@macports.org
+  licenses:
+    - BSD
+  categories:
+    - databases
+- repo: nix_stable_24_05
   srcname: litecli
-  binnames:
-    - litecli
+  visiblename: litecli
+  version: 1.11.0
+  origversion: null
+  status: outdated
+  summary: Command-line interface for SQLite
+  maintainers:
+    - nixos@scriptkiddi.de
+  licenses:
+    - BSD-3-Clause
+- repo: nix_stable_24_11
+  srcname: litecli
+  visiblename: litecli
+  version: 1.12.3
+  origversion: null
+  status: outdated
+  summary: Command-line interface for SQLite
+  maintainers:
+    - nixos@scriptkiddi.de
+  licenses:
+    - BSD-3-Clause
+- repo: nix_stable_25_05
+  srcname: litecli
+  visiblename: litecli
+  version: 1.12.3
+  origversion: null
+  status: outdated
+  summary: Command-line interface for SQLite
+  maintainers:
+    - nixos@scriptkiddi.de
+  licenses:
+    - BSD-3-Clause
+- repo: nix_stable_25_11
+  srcname: litecli
+  visiblename: litecli
+  version: 1.12.3
+  origversion: null
+  status: outdated
+  summary: Command-line interface for SQLite
+  maintainers:
+    - nixos@scriptkiddi.de
+  licenses:
+    - BSD-3-Clause
+- repo: nix_stable_26_05
+  srcname: litecli
   visiblename: litecli
   version: 1.17.1
-  origversion: 1.17.1-3
+  origversion: null
   status: newest
+  summary: Command-line interface for SQLite
   maintainers:
-    - daniel@debian.org
-  categories:
-    - misc
+    - iamanaws@httpd.dev
+  licenses:
+    - BSD-3-Clause
+- repo: nix_unstable
+  srcname: litecli
+  visiblename: litecli
+  version: 1.17.1
+  origversion: null
+  status: newest
+  summary: Command-line interface for SQLite
+  maintainers:
+    - iamanaws@httpd.dev
+    - nixos@scriptkiddi.de
+  licenses:
+    - BSD-3-Clause
 - repo: parrot
   subrepo: parrot/main
   srcname: litecli
@@ -76,15 +340,96 @@
     - daniel@debian.org
   categories:
     - misc
-- repo: homebrew
+- repo: parrot
+  subrepo: parrot-updates/main
   srcname: litecli
+  binnames:
+    - litecli
+  visiblename: litecli
+  version: 1.15.0
+  origversion: 1.15.0-2
+  status: outdated
+  maintainers:
+    - daniel@debian.org
+  categories:
+    - misc
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: litecli
+  binnames:
+    - litecli
+  visiblename: litecli
+  version: 1.15.0
+  origversion: 1.15.0-2
+  status: outdated
+  maintainers:
+    - daniel@debian.org
+  categories:
+    - database
+- repo: termux
+  srcname: litecli
+  binname: litecli
   visiblename: litecli
   version: 1.17.1
   origversion: null
   status: newest
-  summary: CLI for SQLite Databases with auto-completion and syntax highlighting
-- repo: kali_rolling
-  subrepo: main
+  summary: CLI for SQLite databases with auto-completion and syntax highlighting
+  maintainers:
+    - gouranga.das.khulna@gmail.com
+- repo: ubuntu_25_04
+  subrepo: plucky/universe
+  srcname: litecli
+  binnames:
+    - litecli
+  visiblename: litecli
+  version: 1.14.4
+  origversion: 1.14.4-2
+  status: outdated
+  maintainers:
+    - daniel@debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_25_10
+  subrepo: questing/universe
+  srcname: litecli
+  binnames:
+    - litecli
+  visiblename: litecli
+  version: 1.15.0
+  origversion: 1.15.0-2
+  status: outdated
+  maintainers:
+    - daniel@debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_26_04
+  subrepo: resolute/universe
+  srcname: litecli
+  binnames:
+    - litecli
+  visiblename: litecli
+  version: 1.17.1
+  origversion: 1.17.1-1
+  status: newest
+  maintainers:
+    - daniel@debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_26_10
+  subrepo: stonking/universe
+  srcname: litecli
+  binnames:
+    - litecli
+  visiblename: litecli
+  version: 1.17.1
+  origversion: 1.17.1-2
+  status: newest
+  maintainers:
+    - daniel@debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_27_04
+  subrepo: tenacious/universe
   srcname: litecli
   binnames:
     - litecli
@@ -95,7 +440,20 @@
   maintainers:
     - daniel@debian.org
   categories:
-    - misc
+    - universe/misc
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: litecli
+  binname: litecli
+  visiblename: litecli
+  version: 1.17.1
+  origversion: 1.17.1_1
+  status: newest
+  summary: CLI for SQLite Databases with auto-completion and syntax highlighting
+  maintainers:
+    - joel@beckmeyer.us
+  licenses:
+    - BSD-3-Clause
 - repo: devuan_unstable
   subrepo: unstable/main
   srcname: litecli
@@ -109,6 +467,34 @@
     - daniel@debian.org
   categories:
     - misc
+- repo: ubuntu_22_04
+  subrepo: jammy/universe
+  srcname: litecli
+  binnames:
+    - litecli
+  visiblename: litecli
+  version: 1.7.0
+  origversion: 1.7.0-1
+  status: outdated
+  maintainers:
+    - daniel.baumann@progress-linux.org
+  categories:
+    - universe/misc
+- repo: fedora_40
+  subrepo: release
+  srcname: litecli
+  binnames:
+    - litecli
+    - python3-litecli
+  visiblename: litecli
+  version: 1.9.0
+  origversion: 1.9.0-6.fc40
+  status: outdated
+  summary: CLI for SQLite databases
+  licenses:
+    - BSD
+  categories:
+    - Unspecified
 - repo: alpine_3_19
   subrepo: community
   srcname: litecli
@@ -161,6 +547,19 @@
     - folliekazetani@protonmail.com
   licenses:
     - BSD-3-Clause
+- repo: ubuntu_24_04
+  subrepo: noble/universe
+  srcname: litecli
+  binnames:
+    - litecli
+  visiblename: litecli
+  version: 1.10.0
+  origversion: 1.10.0-1
+  status: outdated
+  maintainers:
+    - daniel.baumann@progress-linux.org
+  categories:
+    - universe/misc
 - repo: alpine_3_21
   subrepo: community
   srcname: litecli
@@ -367,417 +766,3 @@
     - daniel@debian.org
   categories:
     - misc
-- repo: fedora_39
-  subrepo: release
-  srcname: litecli
-  binnames:
-    - litecli
-    - python3-litecli
-  visiblename: litecli
-  version: 1.9.0
-  origversion: 1.9.0-4.fc39
-  status: outdated
-  summary: CLI for SQLite databases
-  licenses:
-    - BSD
-  categories:
-    - Unspecified
-- repo: fedora_40
-  subrepo: release
-  srcname: litecli
-  binnames:
-    - litecli
-    - python3-litecli
-  visiblename: litecli
-  version: 1.9.0
-  origversion: 1.9.0-6.fc40
-  status: outdated
-  summary: CLI for SQLite databases
-  licenses:
-    - BSD
-  categories:
-    - Unspecified
-- repo: fedora_41
-  subrepo: release
-  srcname: litecli
-  binnames:
-    - litecli
-    - python3-litecli
-  visiblename: litecli
-  version: 1.9.0
-  origversion: 1.9.0-8.fc41
-  status: outdated
-  summary: CLI for SQLite databases
-  licenses:
-    - BSD
-  categories:
-    - Unspecified
-- repo: fedora_42
-  subrepo: release
-  srcname: litecli
-  binnames:
-    - litecli
-    - python3-litecli
-  visiblename: litecli
-  version: 1.9.0
-  origversion: 1.9.0-10.fc42
-  status: outdated
-  summary: CLI for SQLite databases
-  licenses:
-    - LicenseRef-Callaway-BSD
-  categories:
-    - Unspecified
-- repo: fedora_43
-  subrepo: release
-  srcname: litecli
-  binnames:
-    - litecli
-  visiblename: litecli
-  version: 1.15.0
-  origversion: 1.15.0-3.fc43
-  status: outdated
-  summary: CLI for SQLite Databases with auto-completion and syntax highlighting
-  licenses:
-    - BSD-3-Clause
-  categories:
-    - Unspecified
-- repo: fedora_44
-  subrepo: release
-  srcname: litecli
-  binnames:
-    - litecli
-  visiblename: litecli
-  version: 1.15.0
-  origversion: 1.15.0-4.fc44
-  status: outdated
-  summary: CLI for SQLite Databases with auto-completion and syntax highlighting
-  licenses:
-    - BSD-3-Clause
-  categories:
-    - Unspecified
-- repo: fedora_45
-  subrepo: release
-  srcname: litecli
-  binnames:
-    - litecli
-  visiblename: litecli
-  version: 1.17.1
-  origversion: 1.17.1-3.fc45
-  status: newest
-  summary: CLI for SQLite Databases with auto-completion and syntax highlighting
-  licenses:
-    - BSD-3-Clause
-  categories:
-    - Unspecified
-- repo: fedora_rawhide
-  subrepo: development
-  srcname: litecli
-  binnames:
-    - litecli
-  visiblename: litecli
-  version: 1.17.1
-  origversion: 1.17.1-3.fc45
-  status: newest
-  summary: CLI for SQLite Databases with auto-completion and syntax highlighting
-  licenses:
-    - BSD-3-Clause
-  categories:
-    - Unspecified
-- repo: gentoo
-  srcname: dev-db/litecli
-  visiblename: dev-db/litecli
-  version: "9999"
-  origversion: null
-  status: rolling
-  summary: CLI for SQLite with auto-completion and syntax highlighting
-  maintainers:
-    - mario.haustein@hrz.tu-chemnitz.de
-    - proxy-maint@gentoo.org
-  licenses:
-    - BSD
-  categories:
-    - dev-db
-- repo: gentoo
-  srcname: dev-db/litecli
-  visiblename: dev-db/litecli
-  version: 1.17.1
-  origversion: null
-  status: newest
-  summary: CLI for SQLite with auto-completion and syntax highlighting
-  maintainers:
-    - mario.haustein@hrz.tu-chemnitz.de
-    - proxy-maint@gentoo.org
-  licenses:
-    - BSD
-  categories:
-    - dev-db
-- repo: gentoo_ovl_pentoo
-  srcname: dev-db/litecli
-  visiblename: dev-db/litecli
-  version: 1.17.1
-  origversion: null
-  status: newest
-  maintainers:
-    - mario.haustein@hrz.tu-chemnitz.de
-    - proxy-maint@gentoo.org
-  categories:
-    - dev-db
-- repo: gnuguix
-  srcname: litecli
-  binname: litecli
-  visiblename: litecli
-  version: 1.15.0
-  origversion: null
-  status: outdated
-  summary: CLI for SQLite databases
-- repo: liguros_stable
-  srcname: dev-db/litecli
-  visiblename: dev-db/litecli
-  version: "9999"
-  origversion: null
-  status: rolling
-  summary: CLI for SQLite with auto-completion and syntax highlighting
-  maintainers:
-    - mario.haustein@hrz.tu-chemnitz.de
-    - proxy-maint@gentoo.org
-  licenses:
-    - BSD
-  categories:
-    - dev-db
-- repo: liguros_stable
-  srcname: dev-db/litecli
-  visiblename: dev-db/litecli
-  version: 1.15.0
-  origversion: null
-  status: outdated
-  summary: CLI for SQLite with auto-completion and syntax highlighting
-  maintainers:
-    - mario.haustein@hrz.tu-chemnitz.de
-    - proxy-maint@gentoo.org
-  licenses:
-    - BSD
-  categories:
-    - dev-db
-- repo: liguros_develop
-  srcname: dev-db/litecli
-  visiblename: dev-db/litecli
-  version: 1.17.1
-  origversion: null
-  status: newest
-  summary: CLI for SQLite with auto-completion and syntax highlighting
-  maintainers:
-    - mario.haustein@hrz.tu-chemnitz.de
-    - proxy-maint@gentoo.org
-  licenses:
-    - BSD
-  categories:
-    - dev-db
-- repo: liguros_develop
-  srcname: dev-db/litecli
-  visiblename: dev-db/litecli
-  version: "9999"
-  origversion: null
-  status: rolling
-  summary: CLI for SQLite with auto-completion and syntax highlighting
-  maintainers:
-    - mario.haustein@hrz.tu-chemnitz.de
-    - proxy-maint@gentoo.org
-  licenses:
-    - BSD
-  categories:
-    - dev-db
-- repo: macports
-  srcname: databases/litecli
-  binname: litecli
-  visiblename: litecli
-  version: 1.15.0
-  origversion: null
-  status: outdated
-  summary: CLI for SQLite Databases with auto-completion and syntax highlighting
-  maintainers:
-    - nomaintainer@macports.org
-  licenses:
-    - BSD
-  categories:
-    - databases
-- repo: nix_stable_24_05
-  srcname: litecli
-  visiblename: litecli
-  version: 1.11.0
-  origversion: null
-  status: outdated
-  summary: Command-line interface for SQLite
-  maintainers:
-    - nixos@scriptkiddi.de
-  licenses:
-    - BSD-3-Clause
-- repo: nix_stable_24_11
-  srcname: litecli
-  visiblename: litecli
-  version: 1.12.3
-  origversion: null
-  status: outdated
-  summary: Command-line interface for SQLite
-  maintainers:
-    - nixos@scriptkiddi.de
-  licenses:
-    - BSD-3-Clause
-- repo: nix_stable_25_05
-  srcname: litecli
-  visiblename: litecli
-  version: 1.12.3
-  origversion: null
-  status: outdated
-  summary: Command-line interface for SQLite
-  maintainers:
-    - nixos@scriptkiddi.de
-  licenses:
-    - BSD-3-Clause
-- repo: nix_stable_25_11
-  srcname: litecli
-  visiblename: litecli
-  version: 1.12.3
-  origversion: null
-  status: outdated
-  summary: Command-line interface for SQLite
-  maintainers:
-    - nixos@scriptkiddi.de
-  licenses:
-    - BSD-3-Clause
-- repo: nix_stable_26_05
-  srcname: litecli
-  visiblename: litecli
-  version: 1.17.1
-  origversion: null
-  status: newest
-  summary: Command-line interface for SQLite
-  maintainers:
-    - iamanaws@httpd.dev
-  licenses:
-    - BSD-3-Clause
-- repo: nix_unstable
-  srcname: litecli
-  visiblename: litecli
-  version: 1.17.1
-  origversion: null
-  status: newest
-  summary: Command-line interface for SQLite
-  maintainers:
-    - iamanaws@httpd.dev
-    - nixos@scriptkiddi.de
-  licenses:
-    - BSD-3-Clause
-- repo: termux
-  srcname: litecli
-  binname: litecli
-  visiblename: litecli
-  version: 1.17.1
-  origversion: null
-  status: newest
-  summary: CLI for SQLite databases with auto-completion and syntax highlighting
-  maintainers:
-    - gouranga.das.khulna@gmail.com
-- repo: ubuntu_22_04
-  subrepo: jammy/universe
-  srcname: litecli
-  binnames:
-    - litecli
-  visiblename: litecli
-  version: 1.7.0
-  origversion: 1.7.0-1
-  status: outdated
-  maintainers:
-    - daniel.baumann@progress-linux.org
-  categories:
-    - universe/misc
-- repo: ubuntu_24_04
-  subrepo: noble/universe
-  srcname: litecli
-  binnames:
-    - litecli
-  visiblename: litecli
-  version: 1.10.0
-  origversion: 1.10.0-1
-  status: outdated
-  maintainers:
-    - daniel.baumann@progress-linux.org
-  categories:
-    - universe/misc
-- repo: ubuntu_25_04
-  subrepo: plucky/universe
-  srcname: litecli
-  binnames:
-    - litecli
-  visiblename: litecli
-  version: 1.14.4
-  origversion: 1.14.4-2
-  status: outdated
-  maintainers:
-    - daniel@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_25_10
-  subrepo: questing/universe
-  srcname: litecli
-  binnames:
-    - litecli
-  visiblename: litecli
-  version: 1.15.0
-  origversion: 1.15.0-2
-  status: outdated
-  maintainers:
-    - daniel@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_26_04
-  subrepo: resolute/universe
-  srcname: litecli
-  binnames:
-    - litecli
-  visiblename: litecli
-  version: 1.17.1
-  origversion: 1.17.1-1
-  status: newest
-  maintainers:
-    - daniel@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_26_10
-  subrepo: stonking/universe
-  srcname: litecli
-  binnames:
-    - litecli
-  visiblename: litecli
-  version: 1.17.1
-  origversion: 1.17.1-2
-  status: newest
-  maintainers:
-    - daniel@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_27_04
-  subrepo: tenacious/universe
-  srcname: litecli
-  binnames:
-    - litecli
-  visiblename: litecli
-  version: 1.17.1
-  origversion: 1.17.1-3
-  status: newest
-  maintainers:
-    - daniel@debian.org
-  categories:
-    - universe/misc
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: litecli
-  binname: litecli
-  visiblename: litecli
-  version: 1.17.1
-  origversion: 1.17.1_1
-  status: newest
-  summary: CLI for SQLite Databases with auto-completion and syntax highlighting
-  maintainers:
-    - joel@beckmeyer.us
-  licenses:
-    - BSD-3-Clause
