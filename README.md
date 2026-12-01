@@ -47,22 +47,39 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,320 · **Forks**: 104 · **Open issues**: 136 · **Contributors**: 50
+- **Stars**: 3,320 · **Forks**: 106 · **Open issues**: 136 · **Contributors**: 50
 
 ## Totals (cumulative)
 
-- **Releases**: 15 · **Merged PRs**: 114 · **Open PRs**: 14 · **Closed issues**: 100 · **Open issues**: 36 · **Commits**: 577
+- **Releases**: 15 · **Merged PRs**: 114 · **Open PRs**: 16 · **Closed issues**: 100 · **Open issues**: 36 · **Commits**: 577
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 4 | 0 | 1 | 0 |
-| last60d | 2026-10-01 | 0 | 0 | 5 | 0 | 1 | 0 |
-| 90d | 2026-09-01 | 0 | 0 | 6 | 0 | 1 | 0 |
-| last180d | 2026-06-03 | 0 | 1 | 14 | 3 | 2 | 0 |
-| 360d | 2025-12-05 | 1 | 9 | 14 | 6 | 4 | 31 |
-| last720d | 2024-12-10 | 9 | 33 | 14 | 17 | 10 | 189 |
+| 30d | 2026-11-01 | 0 | 0 | 6 | 0 | 1 | 0 |
+| last60d | 2026-10-02 | 0 | 0 | 7 | 0 | 1 | 0 |
+| 90d | 2026-09-02 | 0 | 0 | 8 | 0 | 1 | 0 |
+| last180d | 2026-06-04 | 0 | 1 | 16 | 3 | 2 | 0 |
+| 360d | 2025-12-06 | 1 | 9 | 16 | 6 | 4 | 31 |
+| last720d | 2024-12-11 | 9 | 33 | 16 | 17 | 10 | 189 |
+
+## Distribution status
+
+Reported by **60** distros on [repology.org](https://repology.org/project/litecli). **23** are ✅ on the latest upstream release, **33** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.17.1` | ✅ latest |
+| Debian 14 | `1.17.1` | ✅ latest |
+| Debian 13 | `1.15.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.17.1` | ✅ latest |
+| Ubuntu 24.04 LTS | `1.10.0` | ⚠️ outdated |
+| Homebrew | `1.17.1` | ✅ latest |
+| Fedora rawhide | `1.17.1` | ✅ latest |
+| Nix unstable | `1.17.1` | ✅ latest |
+| Void | `1.17.1` | ✅ latest |
+| Alpine edge | `1.17.1` | ✅ latest |
 
 ## Improve this data
 
@@ -73,4 +90,4 @@ Install metadata for litecli lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:44:40Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:19:52Z._
