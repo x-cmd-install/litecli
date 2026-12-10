@@ -57,12 +57,29 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 0 | 7 | 0 | 1 | 0 |
-| last60d | 2026-10-10 | 0 | 0 | 9 | 0 | 1 | 0 |
-| 90d | 2026-09-10 | 0 | 0 | 10 | 0 | 1 | 0 |
-| last180d | 2026-06-12 | 0 | 0 | 16 | 3 | 2 | 0 |
-| 360d | 2025-12-14 | 1 | 9 | 18 | 6 | 4 | 30 |
-| last720d | 2024-12-19 | 9 | 33 | 18 | 17 | 10 | 184 |
+| 30d | 2026-11-10 | 0 | 0 | 7 | 0 | 1 | 0 |
+| last60d | 2026-10-11 | 0 | 0 | 9 | 0 | 1 | 0 |
+| 90d | 2026-09-11 | 0 | 0 | 10 | 0 | 1 | 0 |
+| last180d | 2026-06-13 | 0 | 0 | 16 | 3 | 2 | 0 |
+| 360d | 2025-12-15 | 1 | 9 | 18 | 6 | 4 | 30 |
+| last720d | 2024-12-20 | 9 | 33 | 18 | 17 | 10 | 184 |
+
+## Distribution status
+
+Reported by **63** distros on [repology.org](https://repology.org/project/litecli). **26** are ✅ on the latest upstream release, **33** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.17.1` | ✅ latest |
+| Debian 14 | `1.17.1` | ✅ latest |
+| Debian 13 | `1.15.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.17.1` | ✅ latest |
+| Ubuntu 24.04 LTS | `1.10.0` | ⚠️ outdated |
+| Homebrew | `1.17.1` | ✅ latest |
+| Fedora rawhide | `1.17.1` | ✅ latest |
+| Nix unstable | `1.17.1` | ✅ latest |
+| Void | `1.17.1` | ✅ latest |
+| Alpine edge | `1.17.1` | ✅ latest |
 
 ## Improve this data
 
@@ -73,4 +90,4 @@ Install metadata for litecli lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:18:47Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:31:41Z._
