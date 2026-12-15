@@ -1,211 +1,29 @@
-- repo: ubuntu_27_04
-  subrepo: tenacious/universe
+- repo: debian_12
+  subrepo: bookworm/main
   srcname: litecli
   binnames:
     - litecli
   visiblename: litecli
-  version: 1.17.1
-  origversion: 1.17.1-3
-  status: newest
+  version: 1.9.0
+  origversion: 1.9.0-2
+  status: outdated
+  maintainers:
+    - daniel.baumann@progress-linux.org
+  categories:
+    - misc
+- repo: debian_13
+  subrepo: trixie/main
+  srcname: litecli
+  binnames:
+    - litecli
+  visiblename: litecli
+  version: 1.15.0
+  origversion: 1.15.0-2
+  status: outdated
   maintainers:
     - daniel@debian.org
   categories:
-    - universe/misc
-- repo: alpine_3_19
-  subrepo: community
-  srcname: litecli
-  binname: litecli
-  visiblename: litecli
-  version: 1.10.0
-  origversion: 1.10.0-r0
-  status: outdated
-  summary: CLI for SQLite Databases with auto-completion and syntax highlighting
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_3_19
-  subrepo: community
-  srcname: litecli
-  binname: litecli-pyc
-  visiblename: litecli-pyc
-  version: 1.10.0
-  origversion: 1.10.0-r0
-  status: outdated
-  summary: Precompiled Python bytecode for litecli
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_3_20
-  subrepo: community
-  srcname: litecli
-  binname: litecli
-  visiblename: litecli
-  version: 1.11.0
-  origversion: 1.11.0-r0
-  status: outdated
-  summary: CLI for SQLite Databases with auto-completion and syntax highlighting
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_3_20
-  subrepo: community
-  srcname: litecli
-  binname: litecli-pyc
-  visiblename: litecli-pyc
-  version: 1.11.0
-  origversion: 1.11.0-r0
-  status: outdated
-  summary: Precompiled Python bytecode for litecli
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_3_21
-  subrepo: community
-  srcname: litecli
-  binname: litecli
-  visiblename: litecli
-  version: 1.13.2
-  origversion: 1.13.2-r0
-  status: outdated
-  summary: CLI for SQLite Databases with auto-completion and syntax highlighting
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_3_21
-  subrepo: community
-  srcname: litecli
-  binname: litecli-pyc
-  visiblename: litecli-pyc
-  version: 1.13.2
-  origversion: 1.13.2-r0
-  status: outdated
-  summary: Precompiled Python bytecode for litecli
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_3_22
-  subrepo: community
-  srcname: litecli
-  binname: litecli
-  visiblename: litecli
-  version: 1.15.0
-  origversion: 1.15.0-r0
-  status: outdated
-  summary: CLI for SQLite Databases with auto-completion and syntax highlighting
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_3_22
-  subrepo: community
-  srcname: litecli
-  binname: litecli-pyc
-  visiblename: litecli-pyc
-  version: 1.15.0
-  origversion: 1.15.0-r0
-  status: outdated
-  summary: Precompiled Python bytecode for litecli
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_3_23
-  subrepo: community
-  srcname: litecli
-  binname: litecli
-  visiblename: litecli
-  version: 1.17.0
-  origversion: 1.17.0-r0
-  status: outdated
-  summary: CLI for SQLite Databases with auto-completion and syntax highlighting
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_3_23
-  subrepo: community
-  srcname: litecli
-  binname: litecli-pyc
-  visiblename: litecli-pyc
-  version: 1.17.0
-  origversion: 1.17.0-r0
-  status: outdated
-  summary: Precompiled Python bytecode for litecli
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_3_24
-  subrepo: community
-  srcname: litecli
-  binname: litecli
-  visiblename: litecli
-  version: 1.17.1
-  origversion: 1.17.1-r1
-  status: newest
-  summary: CLI for SQLite Databases with auto-completion and syntax highlighting
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_3_24
-  subrepo: community
-  srcname: litecli
-  binname: litecli-pyc
-  visiblename: litecli-pyc
-  version: 1.17.1
-  origversion: 1.17.1-r1
-  status: newest
-  summary: Precompiled Python bytecode for litecli
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_3_25
-  subrepo: community
-  srcname: litecli
-  binname: litecli
-  visiblename: litecli
-  version: 1.17.1
-  origversion: 1.17.1-r1
-  status: newest
-  summary: CLI for SQLite Databases with auto-completion and syntax highlighting
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_3_25
-  subrepo: community
-  srcname: litecli
-  binname: litecli-pyc
-  visiblename: litecli-pyc
-  version: 1.17.1
-  origversion: 1.17.1-r1
-  status: newest
-  summary: Precompiled Python bytecode for litecli
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_edge
-  subrepo: community
-  srcname: litecli
-  binname: litecli
-  visiblename: litecli
-  version: 1.17.1
-  origversion: 1.17.1-r1
-  status: newest
-  summary: CLI for SQLite Databases with auto-completion and syntax highlighting
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - BSD-3-Clause
+    - misc
 - repo: alpine_edge
   subrepo: community
   srcname: litecli
@@ -243,32 +61,201 @@
     - andrejr@aur
   licenses:
     - BSD
-- repo: debian_12
-  subrepo: bookworm/main
+- repo: alpine_3_19
+  subrepo: community
   srcname: litecli
-  binnames:
-    - litecli
+  binname: litecli
   visiblename: litecli
-  version: 1.9.0
-  origversion: 1.9.0-2
+  version: 1.10.0
+  origversion: 1.10.0-r0
   status: outdated
+  summary: CLI for SQLite Databases with auto-completion and syntax highlighting
   maintainers:
-    - daniel.baumann@progress-linux.org
-  categories:
-    - misc
-- repo: debian_13
-  subrepo: trixie/main
+    - folliekazetani@protonmail.com
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_3_19
+  subrepo: community
   srcname: litecli
-  binnames:
-    - litecli
+  binname: litecli-pyc
+  visiblename: litecli-pyc
+  version: 1.10.0
+  origversion: 1.10.0-r0
+  status: outdated
+  summary: Precompiled Python bytecode for litecli
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_3_20
+  subrepo: community
+  srcname: litecli
+  binname: litecli
+  visiblename: litecli
+  version: 1.11.0
+  origversion: 1.11.0-r0
+  status: outdated
+  summary: CLI for SQLite Databases with auto-completion and syntax highlighting
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_3_20
+  subrepo: community
+  srcname: litecli
+  binname: litecli-pyc
+  visiblename: litecli-pyc
+  version: 1.11.0
+  origversion: 1.11.0-r0
+  status: outdated
+  summary: Precompiled Python bytecode for litecli
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_3_21
+  subrepo: community
+  srcname: litecli
+  binname: litecli
+  visiblename: litecli
+  version: 1.13.2
+  origversion: 1.13.2-r0
+  status: outdated
+  summary: CLI for SQLite Databases with auto-completion and syntax highlighting
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_3_21
+  subrepo: community
+  srcname: litecli
+  binname: litecli-pyc
+  visiblename: litecli-pyc
+  version: 1.13.2
+  origversion: 1.13.2-r0
+  status: outdated
+  summary: Precompiled Python bytecode for litecli
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_3_22
+  subrepo: community
+  srcname: litecli
+  binname: litecli
   visiblename: litecli
   version: 1.15.0
-  origversion: 1.15.0-2
+  origversion: 1.15.0-r0
   status: outdated
+  summary: CLI for SQLite Databases with auto-completion and syntax highlighting
   maintainers:
-    - daniel@debian.org
-  categories:
-    - misc
+    - folliekazetani@protonmail.com
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_3_22
+  subrepo: community
+  srcname: litecli
+  binname: litecli-pyc
+  visiblename: litecli-pyc
+  version: 1.15.0
+  origversion: 1.15.0-r0
+  status: outdated
+  summary: Precompiled Python bytecode for litecli
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_3_23
+  subrepo: community
+  srcname: litecli
+  binname: litecli
+  visiblename: litecli
+  version: 1.17.0
+  origversion: 1.17.0-r0
+  status: outdated
+  summary: CLI for SQLite Databases with auto-completion and syntax highlighting
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_3_23
+  subrepo: community
+  srcname: litecli
+  binname: litecli-pyc
+  visiblename: litecli-pyc
+  version: 1.17.0
+  origversion: 1.17.0-r0
+  status: outdated
+  summary: Precompiled Python bytecode for litecli
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_3_24
+  subrepo: community
+  srcname: litecli
+  binname: litecli
+  visiblename: litecli
+  version: 1.17.1
+  origversion: 1.17.1-r1
+  status: newest
+  summary: CLI for SQLite Databases with auto-completion and syntax highlighting
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_3_24
+  subrepo: community
+  srcname: litecli
+  binname: litecli-pyc
+  visiblename: litecli-pyc
+  version: 1.17.1
+  origversion: 1.17.1-r1
+  status: newest
+  summary: Precompiled Python bytecode for litecli
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_3_25
+  subrepo: community
+  srcname: litecli
+  binname: litecli
+  visiblename: litecli
+  version: 1.17.1
+  origversion: 1.17.1-r1
+  status: newest
+  summary: CLI for SQLite Databases with auto-completion and syntax highlighting
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_3_25
+  subrepo: community
+  srcname: litecli
+  binname: litecli-pyc
+  visiblename: litecli-pyc
+  version: 1.17.1
+  origversion: 1.17.1-r1
+  status: newest
+  summary: Precompiled Python bytecode for litecli
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_edge
+  subrepo: community
+  srcname: litecli
+  binname: litecli
+  visiblename: litecli
+  version: 1.17.1
+  origversion: 1.17.1-r1
+  status: newest
+  summary: CLI for SQLite Databases with auto-completion and syntax highlighting
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - BSD-3-Clause
 - repo: debian_14
   subrepo: forky/main
   srcname: litecli
@@ -367,6 +354,19 @@
     - BSD-3-Clause
   categories:
     - Unspecified
+- repo: ubuntu_22_04
+  subrepo: jammy/universe
+  srcname: litecli
+  binnames:
+    - litecli
+  visiblename: litecli
+  version: 1.7.0
+  origversion: 1.7.0-1
+  status: outdated
+  maintainers:
+    - daniel.baumann@progress-linux.org
+  categories:
+    - universe/misc
 - repo: fedora_44
   subrepo: release
   srcname: litecli
@@ -713,19 +713,6 @@
   summary: CLI for SQLite databases with auto-completion and syntax highlighting
   maintainers:
     - gouranga.das.khulna@gmail.com
-- repo: ubuntu_22_04
-  subrepo: jammy/universe
-  srcname: litecli
-  binnames:
-    - litecli
-  visiblename: litecli
-  version: 1.7.0
-  origversion: 1.7.0-1
-  status: outdated
-  maintainers:
-    - daniel.baumann@progress-linux.org
-  categories:
-    - universe/misc
 - repo: ubuntu_24_04
   subrepo: noble/universe
   srcname: litecli
@@ -786,6 +773,19 @@
   visiblename: litecli
   version: 1.17.1
   origversion: 1.17.1-2
+  status: newest
+  maintainers:
+    - daniel@debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_27_04
+  subrepo: tenacious/universe
+  srcname: litecli
+  binnames:
+    - litecli
+  visiblename: litecli
+  version: 1.17.1
+  origversion: 1.17.1-3
   status: newest
   maintainers:
     - daniel@debian.org
