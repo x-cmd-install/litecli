@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,320 · **Forks**: 107 · **Open issues**: 136 · **Contributors**: 50
+- **Stars**: 3,321 · **Forks**: 107 · **Open issues**: 136 · **Contributors**: 50
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 0 | 9 | 0 | 1 | 0 |
-| last60d | 2026-10-18 | 0 | 0 | 10 | 0 | 1 | 0 |
-| 90d | 2026-09-18 | 0 | 0 | 12 | 0 | 1 | 0 |
-| last180d | 2026-06-20 | 0 | 0 | 15 | 3 | 2 | 0 |
-| 360d | 2025-12-22 | 1 | 8 | 20 | 6 | 4 | 20 |
-| last720d | 2024-12-27 | 9 | 33 | 20 | 17 | 9 | 184 |
+| 30d | 2026-11-18 | 0 | 0 | 9 | 0 | 1 | 0 |
+| last60d | 2026-10-19 | 0 | 0 | 10 | 0 | 1 | 0 |
+| 90d | 2026-09-19 | 0 | 0 | 12 | 0 | 1 | 0 |
+| last180d | 2026-06-21 | 0 | 0 | 15 | 3 | 2 | 0 |
+| 360d | 2025-12-23 | 1 | 8 | 20 | 6 | 4 | 20 |
+| last720d | 2024-12-28 | 9 | 33 | 20 | 17 | 9 | 184 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for litecli lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T07:47:49Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:19:09Z._
