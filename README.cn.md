@@ -47,7 +47,7 @@ x install litecli
 
 ## 流行度
 
-- **Star**: 3,322 · **Fork**: 108 · **开放 issue**: 136 · **贡献者**: 50
+- **Star**: 3,323 · **Fork**: 108 · **开放 issue**: 136 · **贡献者**: 50
 
 ## 累计统计
 
@@ -57,12 +57,29 @@ x install litecli
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 0 | 10 | 0 | 1 | 0 |
-| last60d | 2026-10-21 | 0 | 0 | 11 | 0 | 1 | 0 |
-| 90d | 2026-09-21 | 0 | 0 | 13 | 0 | 1 | 0 |
-| last180d | 2026-06-23 | 0 | 0 | 16 | 3 | 2 | 0 |
-| 360d | 2025-12-25 | 1 | 8 | 21 | 6 | 4 | 17 |
-| last720d | 2024-12-30 | 9 | 33 | 21 | 17 | 9 | 184 |
+| 30d | 2026-11-21 | 0 | 0 | 10 | 0 | 0 | 0 |
+| last60d | 2026-10-22 | 0 | 0 | 11 | 0 | 1 | 0 |
+| 90d | 2026-09-22 | 0 | 0 | 13 | 0 | 1 | 0 |
+| last180d | 2026-06-24 | 0 | 0 | 16 | 3 | 2 | 0 |
+| 360d | 2025-12-26 | 1 | 7 | 21 | 6 | 4 | 17 |
+| last720d | 2024-12-31 | 9 | 33 | 21 | 17 | 9 | 183 |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/litecli) 上共有 **63** 个发行版报告此项目。**26** 个 ✅ 已是最新上游版本，**33** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `1.17.1` | ✅ latest |
+| Debian 14 | `1.17.1` | ✅ latest |
+| Debian 13 | `1.15.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.17.1` | ✅ latest |
+| Ubuntu 24.04 LTS | `1.10.0` | ⚠️ outdated |
+| Homebrew | `1.17.1` | ✅ latest |
+| Fedora rawhide | `1.17.1` | ✅ latest |
+| Nix unstable | `1.17.1` | ✅ latest |
+| Void | `1.17.1` | ✅ latest |
+| Alpine edge | `1.17.1` | ✅ latest |
 
 ## 改进这些数据
 
@@ -73,4 +90,4 @@ litecli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261220.yml` · 2026-12-20T04:58:23Z._
+_数据快照: `data/card/261221.yml` · 2026-12-21T05:36:38Z._
