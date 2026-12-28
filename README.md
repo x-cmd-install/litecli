@@ -14,15 +14,15 @@ x install litecli
 
 ## Code insight
 
-Total: **5,995** lines of code across **46** files in the top 5 languages.
+Total: **6,097** lines of code across **46** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 5,903 | 338 | 1,285 | 38 |
+| Python | 6,005 | 338 | 1,306 | 38 |
 | Toml | 67 | 0 | 11 | 1 |
 | Ini | 17 | 0 | 3 | 1 |
 | Autoconf | 8 | 0 | 0 | 1 |
-| Markdown | 0 | 322 | 194 | 5 |
+| Markdown | 0 | 326 | 196 | 5 |
 
 ## OpenSSF Scorecard
 
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.17.1` (2026-01-31)
-- **Last commit**: 2026-06-07
+- **Last commit**: 2026-12-27
 
 ## Popularity
 
-- **Stars**: 3,323 · **Forks**: 111 · **Open issues**: 136 · **Contributors**: 50
+- **Stars**: 3,323 · **Forks**: 113 · **Open issues**: 136 · **Contributors**: 52
 
 ## Totals (cumulative)
 
-- **Releases**: 15 · **Merged PRs**: 114 · **Open PRs**: 23 · **Closed issues**: 100 · **Open issues**: 36 · **Commits**: 577
+- **Releases**: 15 · **Merged PRs**: 117 · **Open PRs**: 23 · **Closed issues**: 101 · **Open issues**: 35 · **Commits**: 582
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 11 | 0 | 0 | 0 |
-| last60d | 2026-10-28 | 0 | 0 | 14 | 0 | 1 | 0 |
-| 90d | 2026-09-28 | 0 | 0 | 16 | 0 | 1 | 0 |
-| last180d | 2026-06-30 | 0 | 0 | 18 | 3 | 2 | 0 |
-| 360d | 2026-01-01 | 1 | 7 | 23 | 6 | 3 | 17 |
-| last720d | 2025-01-06 | 9 | 33 | 23 | 17 | 9 | 179 |
+| 30d | 2026-11-28 | 0 | 3 | 11 | 0 | 0 | 3 |
+| last60d | 2026-10-29 | 0 | 3 | 14 | 0 | 1 | 3 |
+| 90d | 2026-09-29 | 0 | 3 | 16 | 0 | 1 | 3 |
+| last180d | 2026-07-01 | 0 | 3 | 18 | 3 | 2 | 3 |
+| 360d | 2026-01-02 | 1 | 10 | 23 | 6 | 3 | 20 |
+| last720d | 2025-01-07 | 9 | 36 | 23 | 17 | 9 | 183 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for litecli lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:42:50Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:25:29Z._
